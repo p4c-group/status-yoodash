@@ -1,4 +1,4 @@
-# Página de status pública da Yoodash (Upptime).
+# Página de status pública do Yoodash (Upptime).
 # Repositório PÚBLICO no GitHub da p4c-group; a página sai em https://status.yoodash.com.br
 owner: p4c-group
 repo: status-yoodash
@@ -143,15 +143,77 @@ sites:
     requestTimeout: 20
     maxRetries: 2
 
+  # Integrações novas (dez/2026). O slug é fixo para não depender da conversão automática do nome.
+  - name: LinkedIn Ads
+    slug: linkedin-ads
+    url: $GRAFANA_Q_LINKEDIN_ADS
+    icon: https://status.yoodash.com.br/logos/linkedin-ads.svg
+    headers:
+      - "Authorization: Bearer $GRAFANA_TOKEN"
+    __dangerous__body_down_if_regex_missing: '"value":\[\s*[0-9.eE+-]+\s*,\s*"1"\s*\]'
+    maxResponseTime: 10000
+    # Falha rápida: sem isto, cada consulta espera até 60 s e tenta 9 vezes.
+    connectTimeout: 10
+    requestTimeout: 20
+    maxRetries: 2
+  - name: Google Merchant Center
+    slug: google-merchant-center
+    url: $GRAFANA_Q_MERCHANT_CENTER
+    icon: https://status.yoodash.com.br/logos/merchant-center.svg
+    headers:
+      - "Authorization: Bearer $GRAFANA_TOKEN"
+    __dangerous__body_down_if_regex_missing: '"value":\[\s*[0-9.eE+-]+\s*,\s*"1"\s*\]'
+    maxResponseTime: 10000
+    # Falha rápida: sem isto, cada consulta espera até 60 s e tenta 9 vezes.
+    connectTimeout: 10
+    requestTimeout: 20
+    maxRetries: 2
+  - name: YouTube Analytics
+    slug: youtube-analytics
+    url: $GRAFANA_Q_YOUTUBE_ANALYTICS
+    icon: https://status.yoodash.com.br/logos/youtube-analytics.svg
+    headers:
+      - "Authorization: Bearer $GRAFANA_TOKEN"
+    __dangerous__body_down_if_regex_missing: '"value":\[\s*[0-9.eE+-]+\s*,\s*"1"\s*\]'
+    maxResponseTime: 10000
+    # Falha rápida: sem isto, cada consulta espera até 60 s e tenta 9 vezes.
+    connectTimeout: 10
+    requestTimeout: 20
+    maxRetries: 2
+  - name: RD Station CRM
+    slug: rd-station-crm
+    url: $GRAFANA_Q_RD_STATION_CRM
+    icon: https://status.yoodash.com.br/logos/rd-station.png
+    headers:
+      - "Authorization: Bearer $GRAFANA_TOKEN"
+    __dangerous__body_down_if_regex_missing: '"value":\[\s*[0-9.eE+-]+\s*,\s*"1"\s*\]'
+    maxResponseTime: 10000
+    # Falha rápida: sem isto, cada consulta espera até 60 s e tenta 9 vezes.
+    connectTimeout: 10
+    requestTimeout: 20
+    maxRetries: 2
+  - name: RD Station Marketing
+    slug: rd-station-marketing
+    url: $GRAFANA_Q_RD_STATION_MARKETING
+    icon: https://status.yoodash.com.br/logos/rd-station.png
+    headers:
+      - "Authorization: Bearer $GRAFANA_TOKEN"
+    __dangerous__body_down_if_regex_missing: '"value":\[\s*[0-9.eE+-]+\s*,\s*"1"\s*\]'
+    maxResponseTime: 10000
+    # Falha rápida: sem isto, cada consulta espera até 60 s e tenta 9 vezes.
+    connectTimeout: 10
+    requestTimeout: 20
+    maxRetries: 2
+
 status-website:
   cname: status.yoodash.com.br
   name: Yoodash · Status
-  introTitle: Status da Yoodash
-  introMessage: Acompanhe aqui se a Yoodash e as integrações estão funcionando. A página é atualizada a cada 5 minutos.
+  introTitle: Status do Yoodash
+  introMessage: Acompanhe aqui se o Yoodash e as integrações estão funcionando. A página é atualizada a cada 5 minutos.
   navbar:
     - title: Status
       href: /
-    - title: Acessar a Yoodash
+    - title: Acessar o Yoodash
       href: https://app.yoodash.com.br
 
 i18n:
@@ -183,7 +245,7 @@ i18n:
   ms: ms
   loading: Carregando
   navGitHub: GitHub
-  footer: Página de status da Yoodash
+  footer: Página de status do Yoodash
   rateLimitExceededTitle: Limite de acessos atingido
   rateLimitExceededIntro: Você atingiu o número de acessos permitidos por hora. Aguarde um pouco antes de abrir a página de novo ou adicione um token pessoal do GitHub para continuar.
   rateLimitExceededWhatDoesErrorMean: O que significa este erro?
