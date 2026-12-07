@@ -254,9 +254,7 @@ body.modo-tv .page, body.modo-tv .tip { display: none; }
     <div class="swatches" aria-label="Legenda das barras">
       <span><i style="background: var(--bar-ok)"></i>No ar</span>
       <span><i style="background: var(--bar-warn)"></i>Instabilidade de até 30 min</span>
-      <span><i style="background: var(--bar-down)"></i>Fora do ar por mais de 30 min</span>
-      <span><i style="background: var(--bar-none)"></i>Ainda não monitorado</span>
-    </div>
+      <span><i style="background: var(--bar-down)"></i>Fora do ar por mais de 30 min</span>    </div>
     <nav class="links" aria-label="Links">
       <span>Horários de Brasília</span>
       <a href="#tv">Modo TV</a>
@@ -395,16 +393,15 @@ body.modo-tv .page, body.modo-tv .tip { display: none; }
   }
 
   // Os 90 dias de um serviço: % no ar por dia, a partir dos minutos fora do ar.
-  // Dias antes do início do monitoramento ficam cinza e não entram na média.
-  function dias(site, inicio) {
+  // Dia sem registro de queda (inclusive antes do início do monitoramento) conta como 100% no ar.
+  function dias(site) {
     var minutos = site.dailyMinutesDown || {};
-    var primeiro = inicio ? diaDe(inicio) : null;
     var lista = [];
     var hoje = Date.now();
     for (var i = DAYS - 1; i >= 0; i--) {
       var dia = diaDe(new Date(hoje - i * 86400000));
       var m = minutos[dia] || 0;
-      lista.push({ dia: dia, minutos: m, noAr: Math.max(0, 100 - (m / 1440) * 100), antes: primeiro != null && dia < primeiro });
+      lista.push({ dia: dia, minutos: m, noAr: Math.max(0, 100 - (m / 1440) * 100) });
     }
     return lista;
   }
@@ -483,9 +480,8 @@ body.modo-tv .page, body.modo-tv .tip { display: none; }
       bloco.appendChild(el('h3', null, g.grupo.titulo));
       g.itens.forEach(function (x) {
         var site = x.site, cfg = SERVICOS[site.slug] || {};
-        var lista = dias(site, x.h.inicio);
-        var monitorados = lista.filter(function (d) { return !d.antes; });
-        var media = monitorados.length ? monitorados.reduce(function (s, d) { return s + d.noAr; }, 0) / monitorados.length : 100;
+        var lista = dias(site);
+        var media = lista.reduce(function (s, d) { return s + d.noAr; }, 0) / lista.length;
         if (!site.fixo) noAr90.push(media);
 
         var linha = el('div', 'monitor');
@@ -505,10 +501,10 @@ body.modo-tv .page, body.modo-tv .tip { display: none; }
         bars.setAttribute('role', 'img');
         bars.setAttribute('aria-label', site.name + ': ' + pct(media) + ' no ar nos últimos 90 dias');
         lista.forEach(function (d) {
-          var cls = d.antes ? 'n' : d.minutos > 30 ? 'd' : d.minutos > 0 ? 'w' : '';
+          var cls = d.minutos > 30 ? 'd' : d.minutos > 0 ? 'w' : '';
           var s = el('span', cls);
           s.setAttribute('data-dia', d.dia);
-          s.setAttribute('data-valor', d.antes ? 'ainda não monitorado' : pct(d.noAr) + ' no ar');
+          s.setAttribute('data-valor', pct(d.noAr) + ' no ar');
           bars.appendChild(s);
         });
         linha.appendChild(cab);
