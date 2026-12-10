@@ -1,7 +1,7 @@
 url: $GRAFANA_Q_RD_STATION_CRM
 status: up
 code: 200
-responseTime: 431
-lastUpdated: 2026-12-09T07:23:59.472Z
+responseTime: 359
+lastUpdated: 2026-12-10T10:58:38.753Z
 startTime: 2026-12-07T14:27:39.726Z
 generator: Upptime <https://github.com/upptime/upptime>
