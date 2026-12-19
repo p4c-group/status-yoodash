@@ -4,16 +4,16 @@
     "url": "https://app.yoodash.com.br/auth/sign-in",
     "icon": "https://icons.duckduckgo.com/ip3/app.yoodash.com.br.ico",
     "slug": "aplicativo",
-    "status": "up",
+    "status": "down",
     "uptime": "98.01%",
-    "uptimeDay": "84.56%",
-    "uptimeWeek": "88.84%",
-    "uptimeMonth": "97.43%",
+    "uptimeDay": "82.89%",
+    "uptimeWeek": "88.60%",
+    "uptimeMonth": "97.38%",
     "uptimeYear": "98.01%",
     "time": 761,
     "timeDay": 926,
-    "timeWeek": 808,
-    "timeMonth": 789,
+    "timeWeek": 795,
+    "timeMonth": 774,
     "timeYear": 761,
     "dailyMinutesDown": {
       "2026-10-28": 92,
@@ -23,7 +23,7 @@
       "2026-12-17": 202,
       "2026-12-16": 91,
       "2026-12-18": 311,
-      "2026-12-19": 25
+      "2026-12-19": 49
     }
   },
   {
@@ -31,16 +31,16 @@
     "url": "https://api.yoodash.com.br/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.yoodash.com.br.ico",
     "slug": "api",
-    "status": "up",
+    "status": "down",
     "uptime": "97.74%",
-    "uptimeDay": "85.23%",
-    "uptimeWeek": "89.08%",
-    "uptimeMonth": "97.49%",
+    "uptimeDay": "83.89%",
+    "uptimeWeek": "88.89%",
+    "uptimeMonth": "97.44%",
     "uptimeYear": "97.74%",
     "time": 574,
     "timeDay": 729,
-    "timeWeek": 667,
-    "timeMonth": 623,
+    "timeWeek": 653,
+    "timeMonth": 628,
     "timeYear": 574,
     "dailyMinutesDown": {
       "2026-10-23": 186,
@@ -52,7 +52,7 @@
       "2026-12-17": 197,
       "2026-12-16": 86,
       "2026-12-18": 306,
-      "2026-12-19": 20
+      "2026-12-19": 39
     }
   },
   {
@@ -69,7 +69,7 @@
     "time": 380,
     "timeDay": 175,
     "timeWeek": 291,
-    "timeMonth": 294,
+    "timeMonth": 288,
     "timeYear": 380,
     "dailyMinutesDown": {}
   },
@@ -78,16 +78,16 @@
     "url": "$GRAFANA_Q_SINCRONIZACAO",
     "icon": "https://status.yoodash.com.br/favicon.ico",
     "slug": "sincronizacao-de-dados",
-    "status": "up",
-    "uptime": "97.84%",
-    "uptimeDay": "85.40%",
-    "uptimeWeek": "89.14%",
-    "uptimeMonth": "97.50%",
-    "uptimeYear": "97.84%",
+    "status": "down",
+    "uptime": "97.85%",
+    "uptimeDay": "84.15%",
+    "uptimeWeek": "88.96%",
+    "uptimeMonth": "97.46%",
+    "uptimeYear": "97.85%",
     "time": 533,
     "timeDay": 805,
-    "timeWeek": 697,
-    "timeMonth": 653,
+    "timeWeek": 686,
+    "timeMonth": 665,
     "timeYear": 533,
     "dailyMinutesDown": {
       "2026-10-23": 184,
@@ -98,7 +98,7 @@
       "2026-12-17": 196,
       "2026-12-16": 85,
       "2026-12-18": 304,
-      "2026-12-19": 19
+      "2026-12-19": 37
     }
   },
   {
@@ -106,16 +106,16 @@
     "url": "$GRAFANA_Q_ECOMMERCE",
     "icon": "https://status.yoodash.com.br/logos/vtex.svg",
     "slug": "plataformas-de-e-commerce",
-    "status": "up",
+    "status": "down",
     "uptime": "97.86%",
-    "uptimeDay": "85.57%",
-    "uptimeWeek": "89.20%",
-    "uptimeMonth": "97.52%",
+    "uptimeDay": "84.41%",
+    "uptimeWeek": "89.04%",
+    "uptimeMonth": "97.48%",
     "uptimeYear": "97.86%",
     "time": 356,
     "timeDay": 559,
-    "timeWeek": 488,
-    "timeMonth": 459,
+    "timeWeek": 480,
+    "timeMonth": 463,
     "timeYear": 356,
     "dailyMinutesDown": {
       "2026-10-23": 183,
@@ -126,7 +126,7 @@
       "2026-12-17": 194,
       "2026-12-16": 84,
       "2026-12-18": 303,
-      "2026-12-19": 18
+      "2026-12-19": 35
     }
   },
   {
@@ -134,16 +134,16 @@
     "url": "$GRAFANA_Q_MERCADO_LIVRE",
     "icon": "https://status.yoodash.com.br/logos/mercado-livre.svg",
     "slug": "mercado-livre",
-    "status": "up",
+    "status": "down",
     "uptime": "97.87%",
-    "uptimeDay": "85.74%",
-    "uptimeWeek": "89.26%",
-    "uptimeMonth": "97.53%",
+    "uptimeDay": "84.67%",
+    "uptimeWeek": "89.11%",
+    "uptimeMonth": "97.49%",
     "uptimeYear": "97.87%",
     "time": 357,
     "timeDay": 555,
-    "timeWeek": 487,
-    "timeMonth": 461,
+    "timeWeek": 479,
+    "timeMonth": 465,
     "timeYear": 357,
     "dailyMinutesDown": {
       "2026-10-23": 182,
@@ -154,7 +154,7 @@
       "2026-12-17": 193,
       "2026-12-16": 82,
       "2026-12-18": 302,
-      "2026-12-19": 16
+      "2026-12-19": 31
     }
   },
   {
@@ -162,16 +162,16 @@
     "url": "$GRAFANA_Q_SHOPEE",
     "icon": "https://status.yoodash.com.br/logos/shopee.png",
     "slug": "shopee",
-    "status": "up",
+    "status": "down",
     "uptime": "97.88%",
-    "uptimeDay": "85.92%",
-    "uptimeWeek": "89.33%",
-    "uptimeMonth": "97.54%",
+    "uptimeDay": "84.93%",
+    "uptimeWeek": "89.18%",
+    "uptimeMonth": "97.51%",
     "uptimeYear": "97.88%",
     "time": 359,
     "timeDay": 556,
-    "timeWeek": 488,
-    "timeMonth": 459,
+    "timeWeek": 480,
+    "timeMonth": 464,
     "timeYear": 359,
     "dailyMinutesDown": {
       "2026-10-23": 180,
@@ -182,7 +182,7 @@
       "2026-12-17": 192,
       "2026-12-16": 81,
       "2026-12-18": 301,
-      "2026-12-19": 15
+      "2026-12-19": 29
     }
   },
   {
@@ -190,16 +190,16 @@
     "url": "$GRAFANA_Q_ANYMARKET",
     "icon": "https://status.yoodash.com.br/logos/anymarket.svg",
     "slug": "anymarket",
-    "status": "up",
-    "uptime": "97.89%",
-    "uptimeDay": "86.09%",
-    "uptimeWeek": "89.39%",
-    "uptimeMonth": "97.56%",
-    "uptimeYear": "97.89%",
+    "status": "down",
+    "uptime": "97.90%",
+    "uptimeDay": "85.19%",
+    "uptimeWeek": "89.26%",
+    "uptimeMonth": "97.53%",
+    "uptimeYear": "97.90%",
     "time": 364,
     "timeDay": 557,
-    "timeWeek": 491,
-    "timeMonth": 463,
+    "timeWeek": 483,
+    "timeMonth": 467,
     "timeYear": 364,
     "dailyMinutesDown": {
       "2026-10-23": 179,
@@ -210,7 +210,7 @@
       "2026-12-17": 190,
       "2026-12-16": 80,
       "2026-12-18": 300,
-      "2026-12-19": 14
+      "2026-12-19": 27
     }
   },
   {
@@ -218,16 +218,16 @@
     "url": "$GRAFANA_Q_GOOGLE_ADS",
     "icon": "https://status.yoodash.com.br/logos/google-ads.svg",
     "slug": "google-ads",
-    "status": "up",
-    "uptime": "97.90%",
-    "uptimeDay": "86.26%",
-    "uptimeWeek": "89.45%",
-    "uptimeMonth": "97.57%",
-    "uptimeYear": "97.90%",
+    "status": "down",
+    "uptime": "97.91%",
+    "uptimeDay": "85.45%",
+    "uptimeWeek": "89.34%",
+    "uptimeMonth": "97.55%",
+    "uptimeYear": "97.91%",
     "time": 361,
     "timeDay": 555,
-    "timeWeek": 487,
-    "timeMonth": 470,
+    "timeWeek": 479,
+    "timeMonth": 474,
     "timeYear": 361,
     "dailyMinutesDown": {
       "2026-10-23": 178,
@@ -238,7 +238,7 @@
       "2026-12-17": 189,
       "2026-12-16": 79,
       "2026-12-18": 298,
-      "2026-12-19": 13
+      "2026-12-19": 25
     }
   },
   {
@@ -246,16 +246,16 @@
     "url": "$GRAFANA_Q_META_ADS",
     "icon": "https://status.yoodash.com.br/logos/meta-ads.svg",
     "slug": "meta-ads",
-    "status": "up",
+    "status": "down",
     "uptime": "97.92%",
-    "uptimeDay": "86.43%",
-    "uptimeWeek": "89.51%",
-    "uptimeMonth": "97.59%",
+    "uptimeDay": "85.71%",
+    "uptimeWeek": "89.41%",
+    "uptimeMonth": "97.56%",
     "uptimeYear": "97.92%",
     "time": 356,
     "timeDay": 558,
-    "timeWeek": 487,
-    "timeMonth": 459,
+    "timeWeek": 479,
+    "timeMonth": 464,
     "timeYear": 356,
     "dailyMinutesDown": {
       "2026-10-23": 177,
@@ -266,7 +266,7 @@
       "2026-12-17": 187,
       "2026-12-16": 77,
       "2026-12-18": 297,
-      "2026-12-19": 11
+      "2026-12-19": 21
     }
   },
   {
@@ -274,16 +274,16 @@
     "url": "$GRAFANA_Q_TIKTOK_ADS",
     "icon": "https://status.yoodash.com.br/logos/tiktok-ads.svg",
     "slug": "tik-tok-ads",
-    "status": "up",
-    "uptime": "97.93%",
-    "uptimeDay": "86.60%",
-    "uptimeWeek": "89.57%",
-    "uptimeMonth": "97.60%",
-    "uptimeYear": "97.93%",
+    "status": "down",
+    "uptime": "97.94%",
+    "uptimeDay": "85.97%",
+    "uptimeWeek": "89.48%",
+    "uptimeMonth": "97.58%",
+    "uptimeYear": "97.94%",
     "time": 360,
     "timeDay": 554,
-    "timeWeek": 486,
-    "timeMonth": 461,
+    "timeWeek": 478,
+    "timeMonth": 465,
     "timeYear": 360,
     "dailyMinutesDown": {
       "2026-10-23": 175,
@@ -294,7 +294,7 @@
       "2026-12-17": 186,
       "2026-12-16": 76,
       "2026-12-18": 296,
-      "2026-12-19": 10
+      "2026-12-19": 19
     }
   },
   {
@@ -302,16 +302,16 @@
     "url": "$GRAFANA_Q_GA4",
     "icon": "https://status.yoodash.com.br/logos/ga4.svg",
     "slug": "google-analytics-4",
-    "status": "up",
-    "uptime": "97.94%",
-    "uptimeDay": "86.77%",
-    "uptimeWeek": "89.63%",
-    "uptimeMonth": "97.61%",
-    "uptimeYear": "97.94%",
+    "status": "down",
+    "uptime": "97.95%",
+    "uptimeDay": "86.23%",
+    "uptimeWeek": "89.56%",
+    "uptimeMonth": "97.60%",
+    "uptimeYear": "97.95%",
     "time": 358,
     "timeDay": 557,
-    "timeWeek": 487,
-    "timeMonth": 462,
+    "timeWeek": 480,
+    "timeMonth": 467,
     "timeYear": 358,
     "dailyMinutesDown": {
       "2026-10-23": 174,
@@ -322,7 +322,7 @@
       "2026-12-17": 185,
       "2026-12-16": 75,
       "2026-12-18": 295,
-      "2026-12-19": 9
+      "2026-12-19": 17
     }
   },
   {
@@ -330,16 +330,16 @@
     "url": "$GRAFANA_Q_GOOGLE_SEARCH",
     "icon": "https://status.yoodash.com.br/logos/google-search.svg",
     "slug": "google-search-console",
-    "status": "up",
-    "uptime": "97.95%",
-    "uptimeDay": "86.94%",
-    "uptimeWeek": "89.70%",
-    "uptimeMonth": "97.63%",
-    "uptimeYear": "97.95%",
+    "status": "down",
+    "uptime": "97.96%",
+    "uptimeDay": "86.49%",
+    "uptimeWeek": "89.63%",
+    "uptimeMonth": "97.61%",
+    "uptimeYear": "97.96%",
     "time": 363,
     "timeDay": 556,
-    "timeWeek": 488,
-    "timeMonth": 461,
+    "timeWeek": 480,
+    "timeMonth": 466,
     "timeYear": 363,
     "dailyMinutesDown": {
       "2026-10-23": 173,
@@ -350,7 +350,7 @@
       "2026-12-17": 184,
       "2026-12-16": 73,
       "2026-12-18": 294,
-      "2026-12-19": 8
+      "2026-12-19": 15
     }
   },
   {
@@ -358,15 +358,15 @@
     "url": "$GRAFANA_Q_LINKEDIN_ADS",
     "icon": "https://status.yoodash.com.br/logos/linkedin-ads.svg",
     "slug": "linkedin-ads",
-    "status": "up",
-    "uptime": "93.79%",
-    "uptimeDay": "87.11%",
-    "uptimeWeek": "89.76%",
-    "uptimeMonth": "93.79%",
-    "uptimeYear": "93.79%",
+    "status": "down",
+    "uptime": "94.07%",
+    "uptimeDay": "86.75%",
+    "uptimeWeek": "89.70%",
+    "uptimeMonth": "94.07%",
+    "uptimeYear": "94.07%",
     "time": 468,
     "timeDay": 555,
-    "timeWeek": 489,
+    "timeWeek": 482,
     "timeMonth": 468,
     "timeYear": 468,
     "dailyMinutesDown": {
@@ -374,7 +374,7 @@
       "2026-12-17": 182,
       "2026-12-16": 72,
       "2026-12-18": 293,
-      "2026-12-19": 6
+      "2026-12-19": 11
     }
   },
   {
@@ -382,15 +382,15 @@
     "url": "$GRAFANA_Q_MERCHANT_CENTER",
     "icon": "https://status.yoodash.com.br/logos/merchant-center.svg",
     "slug": "google-merchant-center",
-    "status": "up",
-    "uptime": "93.83%",
-    "uptimeDay": "87.29%",
-    "uptimeWeek": "89.82%",
-    "uptimeMonth": "93.83%",
-    "uptimeYear": "93.83%",
+    "status": "down",
+    "uptime": "94.12%",
+    "uptimeDay": "87.00%",
+    "uptimeWeek": "89.78%",
+    "uptimeMonth": "94.12%",
+    "uptimeYear": "94.12%",
     "time": 471,
     "timeDay": 555,
-    "timeWeek": 493,
+    "timeWeek": 480,
     "timeMonth": 471,
     "timeYear": 471,
     "dailyMinutesDown": {
@@ -398,7 +398,7 @@
       "2026-12-17": 182,
       "2026-12-16": 71,
       "2026-12-18": 292,
-      "2026-12-19": 5
+      "2026-12-19": 9
     }
   },
   {
@@ -406,15 +406,15 @@
     "url": "$GRAFANA_Q_YOUTUBE_ANALYTICS",
     "icon": "https://status.yoodash.com.br/logos/youtube-analytics.svg",
     "slug": "youtube-analytics",
-    "status": "up",
-    "uptime": "93.87%",
-    "uptimeDay": "87.46%",
-    "uptimeWeek": "89.88%",
-    "uptimeMonth": "93.87%",
-    "uptimeYear": "93.87%",
+    "status": "down",
+    "uptime": "94.16%",
+    "uptimeDay": "87.26%",
+    "uptimeWeek": "89.85%",
+    "uptimeMonth": "94.16%",
+    "uptimeYear": "94.16%",
     "time": 466,
     "timeDay": 558,
-    "timeWeek": 486,
+    "timeWeek": 478,
     "timeMonth": 466,
     "timeYear": 466,
     "dailyMinutesDown": {
@@ -422,7 +422,7 @@
       "2026-12-17": 181,
       "2026-12-16": 70,
       "2026-12-18": 291,
-      "2026-12-19": 4
+      "2026-12-19": 7
     }
   },
   {
@@ -430,15 +430,15 @@
     "url": "$GRAFANA_Q_RD_STATION_CRM",
     "icon": "https://status.yoodash.com.br/logos/rd-station.png",
     "slug": "rd-station-crm",
-    "status": "up",
-    "uptime": "93.90%",
-    "uptimeDay": "87.63%",
-    "uptimeWeek": "89.94%",
-    "uptimeMonth": "93.90%",
-    "uptimeYear": "93.90%",
+    "status": "down",
+    "uptime": "94.20%",
+    "uptimeDay": "87.52%",
+    "uptimeWeek": "89.92%",
+    "uptimeMonth": "94.20%",
+    "uptimeYear": "94.20%",
     "time": 468,
     "timeDay": 559,
-    "timeWeek": 488,
+    "timeWeek": 480,
     "timeMonth": 468,
     "timeYear": 468,
     "dailyMinutesDown": {
@@ -446,7 +446,7 @@
       "2026-12-17": 179,
       "2026-12-16": 68,
       "2026-12-18": 289,
-      "2026-12-19": 3
+      "2026-12-19": 5
     }
   },
   {
@@ -454,15 +454,15 @@
     "url": "$GRAFANA_Q_RD_STATION_MARKETING",
     "icon": "https://status.yoodash.com.br/logos/rd-station.png",
     "slug": "rd-station-marketing",
-    "status": "up",
-    "uptime": "93.94%",
-    "uptimeDay": "87.80%",
+    "status": "down",
+    "uptime": "94.24%",
+    "uptimeDay": "87.78%",
     "uptimeWeek": "90.00%",
-    "uptimeMonth": "93.94%",
-    "uptimeYear": "93.94%",
+    "uptimeMonth": "94.24%",
+    "uptimeYear": "94.24%",
     "time": 466,
     "timeDay": 559,
-    "timeWeek": 487,
+    "timeWeek": 480,
     "timeMonth": 466,
     "timeYear": 466,
     "dailyMinutesDown": {
